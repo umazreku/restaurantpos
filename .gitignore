@@ -1,0 +1,29 @@
+# Injoro varësitë e instaluara
+node_modules/
+
+# Injoro skedarët e mjedisit (sekretet)
+.env
+.env.*
+
+# Injoro skedarët e prodhuar nga ndërtimi (build)
+dist/
+dist-ssr/
+*.local
+
+# Injoro skedarët log dhe cache
+/logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.pnpm-store/
+.vite-node/
+.vite/
+
+# Injoro skedarët e sistemit operativ
+.DS_Store
+Thumbs.db
+
+# Injoro folderin e vjetër të klientit
+client_old/
